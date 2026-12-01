@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--q", type=float, default=0.99)
     parser.add_argument("--window", type=int, default=101)
     parser.add_argument("--lag", type=int, default=32)
-    parser.add_argument("--fit-frac", type=int, default=0.8)
+    parser.add_argument("--fit-frac", type=float, default=0.8)
     parser.add_argument("--data-dir", default='data')
     args = parser.parse_args()
 
