@@ -1,8 +1,8 @@
 [project]
 name = "Starling"
-version = "0.1.0"
+version = "0.2.0"
 requires-python = ">=3.9"
-dependencies = ["numpy", "pandas", "matplotlib"]
+dependencies = ["numpy", "pandas", "matplotlib", "scipy", "scikit-learn", "joblib", "mlflow>=3.0,<4"]
 
 [build-system]
 requires = ["setuptools>=61"]

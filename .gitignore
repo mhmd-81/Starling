@@ -222,3 +222,19 @@ __marimo__/
 data/
 .vscode/
 mlflow.db
+
+# Starling - Local development
+.idea/
+
+# MLflow databases
+mlflow_airflow.db
+mlflow*.db-journal
+mlflow*.db-wal
+mlflow*.db-shm
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Personal experiments and notebooks
+/src/mtb/
