@@ -256,9 +256,9 @@ If you use this work, please cite:
 
 ```bibtex
 @software{starling2026,
-  author    = {Mohammad Amin Alemohammad},
+  author    = {Mohammad Amin Alemohammad}, 
   title     = {Starling: Beyond Static Models - Evaluating Drift-Aware Retraining for Time-Series Anomaly Detection},
   year      = {2026},
-  url       = {<your-repo-url>}
+  url       = {<https://github.com/mhmd-81/Starling>}
 }
 ```
