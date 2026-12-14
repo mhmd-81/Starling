@@ -1,0 +1,11 @@
+method,arm,channels,median_f1,mean_f1,median_recall,median_fpr,share_fpr_over_5pct,median_coverage,median_refits
+linear,drift,41,0.09,0.182,0.058,0.015,0.098,0.073,5.0
+linear,drift_guard,41,0.073,0.177,0.078,0.015,0.22,0.099,2.0
+linear,periodic,41,0.077,0.17,0.049,0.016,0.122,0.058,30.0
+linear,periodic_guard,41,0.065,0.163,0.099,0.017,0.268,0.099,20.0
+linear,static,41,0.048,0.2,0.074,0.009,0.244,0.078,0.0
+rolling_median,drift,41,0.101,0.167,0.063,0.009,0.122,0.063,5.0
+rolling_median,drift_guard,41,0.094,0.172,0.07,0.009,0.195,0.07,3.0
+rolling_median,periodic,41,0.101,0.168,0.058,0.011,0.122,0.058,30.0
+rolling_median,periodic_guard,41,0.101,0.187,0.067,0.011,0.171,0.067,28.0
+rolling_median,static,41,0.04,0.15,0.027,0.0,0.122,0.024,0.0
